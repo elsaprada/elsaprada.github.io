@@ -44,7 +44,9 @@ Vo Tien Phong, Elsa Prada, Pablo San-Jose, Francisco Guinea, Eugene J Mele
 
 Carlos Payá, Ángel Ibabe, Mario Gómez, Thomas Kanne, Jesper Nygård, Ramón Aguado, Pablo San-Jose, Eduardo J. H. Lee, Elsa Prada
 
-*[Phys. Rev. B **114**, L260508 (2026)](https://doi.org/10.1103/8vql-tyn3) [![](/assets/icons/editor.jpg)](https://journals.aps.org/prb/highlights)*
+*[Phys. Rev. B **114**, L260508 (2026)](https://doi.org/10.1103/8vql-tyn3)*
+
+<!--*[Phys. Rev. B **114**, L260508 (2026)](https://doi.org/10.1103/8vql-tyn3) [![](/assets/icons/editor.jpg)](https://journals.aps.org/prb/highlights)*-->
 <!--*Preprint [	arXiv:2607.18371](https://arxiv.org/abs/2607.18371)*-->
 
 Highlighted as  [Editor's Suggestion](https://journals.aps.org/prb/highlights)
@@ -86,8 +88,9 @@ Carlos Payá, Oliver Solow, Elsa Prada, Ramón Aguado, Karsten Flensberg
 
 Tim Kokkeler, Mateo Uldemolins, Francisco Lobo, F. Sebastian Bergeret, Elsa Prada, Pablo San-Jose
 
-*[Phys. Rev. Lett. **136**, 086001 (2026)](https://doi.org/10.1103/qb8l-cj9j) [![](/assets/icons/editor.jpg)](https://journals.aps.org/prl/issues/136/8)*
-<!--*Preprint [arXiv:2510.20892](https://arxiv.org/abs/2510.20892)**-->
+*[Phys. Rev. Lett. **136**, 086001 (2026)](https://doi.org/10.1103/qb8l-cj9j)*
+<!--*[Phys. Rev. Lett. **136**, 086001 (2026)](https://doi.org/10.1103/qb8l-cj9j) [![](/assets/icons/editor.jpg)](https://journals.aps.org/prl/issues/136/8)*-->
+<!--*Preprint [arXiv:2510.20892](https://arxiv.org/abs/2510.20892)*-->
 
 Highlighted as  [Editor's Suggestion](https://journals.aps.org/prl/issues/136/8)
 @@

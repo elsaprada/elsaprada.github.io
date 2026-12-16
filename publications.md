@@ -10,6 +10,15 @@ title = "Publications"
 # 2026
 @@papericon ![](/assets/icons/arxiv.png) @@
 @@paperdata
+**77. [Little-Parks effect in thin superconducting rings and cylinders: diffusive versus ballistic regime](https://doi.org/10.48550/arXiv.2612.23289)**
+
+Francisco Lobo, Elsa Prada, Pablo San-Jose
+
+*Preprint [arXiv:2612.23289](https://doi.org/10.48550/arXiv.2612.23289)*
+@@
+
+@@papericon ![](/assets/icons/arxiv.png) @@
+@@paperdata
 **76. [Electrostatic and magnetic control of the anomalous Josephson phase in ferromagnetic hybrid junctions](https://doi.org/10.48550/arXiv.2611.21593)**
 
 D. Rana, O. S. Kurapati, N. Vanjarapu, J. Zhao, J. B. F. Wolters, Y. Liu, P. Krogstrup, A. L. R. Manesco, S. D. Escribano, E. Prada, S. Vaitiekėnas
